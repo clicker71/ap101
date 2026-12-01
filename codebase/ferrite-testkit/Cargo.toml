@@ -14,6 +14,7 @@ version = "0.1.0"
 edition = "2021"
 authors = ["Daniil Solgalov <clicker71@github.com>"]
 description = "Test utilities for ferrite-core discipline: heap isolation, PBT strategies"
+license = "MIT"
 
 [dependencies]
 ferrite-core = { path = "../ferrite-core", features = ["std"] }
